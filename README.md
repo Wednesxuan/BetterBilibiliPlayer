@@ -49,10 +49,17 @@
    <img width="1905" height="846" alt="image" src="https://github.com/user-attachments/assets/558ab427-cb5d-4f4f-8704-5f7b4a585f6e" />
    暗色模式
    <img width="1903" height="847" alt="image" src="https://github.com/user-attachments/assets/39db01c4-ba6b-44f6-a0a1-076e72156e90" />
+    - 其他界面的模糊效果
+
+    ......
 
    ## 兼容性
    在前期个人使用的时候兼容了[BewlyCat](https://github.com/keleus/BewlyCat)，其他插件可能也兼容，但是氛围灯效可能不兼容改动了播放器层级的插件
 
- - 其他界面的模糊效果
+   ## 版权与声明
+随扩展分发的：qrcodejs、spark-md5
+不随扩展分发的：FFmpeg（ffmpeg.wasm）、mp4box.js、mp4-muxer
+
+
 
  ......
