@@ -58,7 +58,10 @@
 
    ## 版权与声明
 随扩展分发的：qrcodejs、spark-md5
+
 不随扩展分发的：FFmpeg（ffmpeg.wasm）、mp4box.js、mp4-muxer
+
+声明文件在浏览器扩展压缩包内
 
 
 
