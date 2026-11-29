@@ -1,0 +1,2 @@
+# BetterBilibiliPlayer
+B站web端的视频播放页进行美化及功能增强
