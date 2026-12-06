@@ -67,5 +67,6 @@ BetterBilibiliPlayer 是一个由 AI 编写的浏览器扩展，为 B站 Web 端
 随扩展分发的：qrcodejs、spark-md5
 
 不随扩展分发的：FFmpeg（ffmpeg.wasm）、mp4box.js、mp4-muxer
+浏览器扩展目前以MIT协议分发，其声明与第三方库授权文件在浏览器扩展压缩包内
 
 声明文件在浏览器扩展压缩包内
