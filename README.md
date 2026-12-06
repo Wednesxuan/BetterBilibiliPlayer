@@ -21,7 +21,7 @@ BetterBilibiliPlayer 是一个由 AI 编写的浏览器扩展，为 B站 Web 端
 
 - 氛围灯效
 - 播放器通知栏动画
-- 网页背景模糊
+- 网页背景模糊(下图展示也包括了氛围灯效，网页背景模糊不包括黑边填充效果)
 
 ![氛围灯效与网页背景模糊](pictures/ambient-light.png)
 
