@@ -34,6 +34,7 @@ BetterBilibiliPlayer 是一个由 AI 编写的浏览器扩展，为 B站 Web 端
 - 视频卡片与其他详细信息卡片显示
 
 ![视频卡片](pictures/video-card.png)
+![其他卡片](pictures/stats-detail.png)
 
 - 简介快捷链接跳转
 
