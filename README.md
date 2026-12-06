@@ -1,70 +1,71 @@
 # BetterBilibiliPlayer
 
+BetterBilibiliPlayer 是一个由 AI 编写的浏览器扩展，为 B站 Web 端播放器（与播放页界面）进行了一些界面美化与功能增强
+
 该仓库为原个人仓库[wednesxuan.github.io](https://github.com/Wednesxuan/wednesxuan.github.io)里的小东西创建的一个独立仓库。
 
+
 > [!IMPORTANT]
-> 1. 该浏览器扩展仅供个人使用以及展示AI代码能力
-> 2. 该浏览器扩展是 vibecoding 作品，不建议用此进行代码学习
-> 3. 我没有太多的时间去维护这个仓库，所以当我有很长一段时间不维护或者是官方不允许该项目继续存在，会 public archive 处理，如对本项目感兴趣请 fork 本项目继续开发
-> 4. 我可能无法及时查看或处理你们的任何行为或者请求（如功能建议，bug 汇报或官方向我发送的不允许该项目继续存在的请求），请见谅
-
-## 功能（还在编辑中）
-
-1. 受限情况下的视频下载
-   - MP4与DASH接口
-   - 封面、视频 JSON、弹幕与字幕
-   - 在第三方工具网站上缓存该视频基本数据
-   
-   ......
-> [!WARNING]
->1.为保护创作者的版权利益以及其他合规性风险，标注了“未经作者授权，禁止转载”的视频默认不允许下载，在设置里也没有允许下载这类视频的设置
+> 提醒与声明
 >
->2.仅支持用户上传视频，平台版权内容不提供该功能
+> 1. 本浏览器扩展是 vibecoding 作品，在代码能力和 UI 设计上与人类有所差距，并且部分功能可能只适用于我个人，其他人可能用不到。如果介意 AI 与部分用不到的功能的，请不要使用。
+> 2. 本浏览器扩展所有用到的接口、数据来源以及部分美化效果的实现，来自互联网已公开的资料，部分甚至已经进入 AI 的数据库。且本扩展大部分功能已在许多其他相关项目上实现，我只是让 AI 把这些功能以自己的偏好整理起来，并制作本扩展。本扩展不包括任何付费内容破解，并且有意限制了部分在其他项目中能够获取的内容。
+> 3. 对于其他用户，我只在非工作（上学）日可能会维护该仓库，此时间段以外的任何请求都可能不会查看到或处理，且本人几乎没有代码能力，如有代码能力且对本项目感兴趣的用户还请 fork 本项目继续开发。
+> 4. 对于官方或授权的机构以及其他可能因此导致利益受损的，在第 3 点提到的时间段以外，会把仓库设置为 Public archive 以证明我已暂停维护该项目。如认为本扩展侵犯了你们的利益，请务必在非工作日或者要求我必须做出行动的日期之前在非工作日内的时候发送请求，我可以更快的做出行动，感谢理解。
 
-2. 画质列表支持显示详细信息
-   - 每档画质显示分辨率与码率
-   <img width="250" height="410" alt="image" src="https://github.com/user-attachments/assets/832ec9ca-18fb-470a-ae2b-768d21e2de77" />
+## 特性
 
+本扩展主要修改了两个部分。
 
-3. 一些小功能的添加与增强
-   - 播放量与弹幕量的详情显示
-   <img width="751" height="131" alt="image" src="https://github.com/user-attachments/assets/9677da11-7f8d-49c3-a184-5b3b38cff83c" />
+**界面美化**
 
-   - 站内视频显示视频卡片
-<img width="665" height="421" alt="image" src="https://github.com/user-attachments/assets/72745313-191d-4b3a-a151-df2ed4accdd4" />
+- 氛围灯效
+- 播放器通知栏动画
+- 网页背景模糊
 
+![氛围灯效与网页背景模糊](pictures/ambient-light.png)
 
-   - 评论图片下载
-<img width="291" height="199" alt="image" src="https://github.com/user-attachments/assets/a7f843cd-eb5c-4942-80c9-86f9e609f48d" />
+暗色模式：
 
-  ......
-   
+![暗色模式](pictures/dark-mode.png)
 
-4. 统计信息界面添加信息与翻译
-   - 把统计信息翻译为中文，并添加部分信息（翻译仅供参考）
-   <img width="1107" height="666" alt="image" src="https://github.com/user-attachments/assets/b90736c3-a40d-4e70-9d99-98fbb064a78d" />
+**功能增强**
 
+- 视频卡片与其他详细信息卡片显示
 
-5. 界面美化
-   - 氛围灯效与网页背景模糊
-  （下图是两个效果都开启的情况下）
-   <img width="1905" height="846" alt="image" src="https://github.com/user-attachments/assets/558ab427-cb5d-4f4f-8704-5f7b4a585f6e" />
-   暗色模式
-   <img width="1903" height="847" alt="image" src="https://github.com/user-attachments/assets/39db01c4-ba6b-44f6-a0a1-076e72156e90" />
-    - 其他界面的模糊效果
+![视频卡片](pictures/video-card.png)
 
-    ......
+- 简介快捷链接跳转
 
-   ## 兼容性
-   在前期个人使用的时候兼容了[BewlyCat](https://github.com/keleus/BewlyCat)，其他插件可能也兼容，但是氛围灯效可能不兼容改动了播放器层级的插件
+- 评论区图片下载
 
-   ## 版权与声明
+![评论区图片下载](pictures/comment-img.png)
+
+- （受限的\*）视频下载
+
+- CDN 优选
+
+- 画质列表支持显示详细信息
+
+![画质列表](pictures/quality-list.png)
+
+- 统计信息界面添加信息与翻译
+
+![统计信息](pictures/stats-panel.png)
+
+> [!TIP]
+> 受限的：指声明了“未经作者授权，禁止转载”的视频正常情况下无法下载。
+>
+> 如果你以任何方式解除了该限制，下载面板会留下最后的提示，若仍无视提示并滥用下载的视频，后果自行承担。
+
+## 兼容性
+
+在前期个人使用的时候兼容了 [BewlyCat](https://github.com/keleus/BewlyCat)，其他插件可能也兼容，但是氛围灯效可能不兼容改动了播放器层级的插件。
+
+## 版权与声明
+
 随扩展分发的：qrcodejs、spark-md5
 
 不随扩展分发的：FFmpeg（ffmpeg.wasm）、mp4box.js、mp4-muxer
 
 声明文件在浏览器扩展压缩包内
-
-
-
- ......
